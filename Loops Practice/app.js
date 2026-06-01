@@ -26,7 +26,7 @@
 // }
 
 // break and Continue //
- 1
+
 // for(var i = 1; i < 21; i++){
 //     console.log(i);
 //     if(i % 7 === 0){
@@ -38,16 +38,16 @@
 // for (var i = 1; i < 11; i++){
 //     console.log(i);
 //     if(i === 5){
-//         break
+//         break;
 //     }
 // }
 
 // for (var i = 0; i < 21; i++){
-//     if(i % 3 === 0) continue;
+//     if(i % 3 === 1) continue;
 //         console.log(i)
 // }
 
-// for(var i = 0; i < 11; i++){
+// for(var i = 0; i < 16; i++){
 //     if(i % 4 === 0) continue; 
 //     console.log(i);
 // }
@@ -65,9 +65,30 @@
 //         count++
 //         console.log(i);
 //     }
-//     if(i === 8)
+//     if(i === 30)
 //         break;
 // }
+
+// var count = 0;
+
+// for(var i = 0; i < 21; i++){
+//     if(i % 2 === 1){
+//         count++;
+//         console.log(i);
+//     }
+// }
+
+// var count = 0;
+
+// for (let i = 1; i < 31; i++) {
+//     if(i % 2 === 0){
+//         count++;
+//         console.log(i);
+//     }
+// }
+
+
+
 
 // for(var i = 0; i < 11; i++){
 //     if(i === 8) continue;
